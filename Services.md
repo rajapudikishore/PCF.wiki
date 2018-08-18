@@ -1,0 +1,29 @@
+**12 Factors - Configuration, Backing services**
+- Config - Store Config in Environment 
+- Backing Services - Treat backing services as attached resources
+
+## Provision mysql to an app:
+- Create service: cf create-service p-mysql 100mb-dev myapp-msql
+- Bind it to the service: cf bind-service myapp myapp-service
+ 
+- During the mysql binding VCAP_Services for mysql will be injected into the container
+- Cf env myapp - Prints out all the environment variables of myapp
+- Any PCF unmanaged services can also be provisioned (User provided service instances Eg: Oracle, DB2)
+- Cf create-user-provided-service service-name -p uri
+
+## Marketplace
+Managed services advertise a catalog of plans from which instances can be provisioned.
+Eg: mysql 100mb, redis dedicated or shared plans
+
+## Service
+manages service instance life cycle
+- Create
+- Bind
+- Unbind
+- delete
+
+## VCAP_Services
+All the configuration of the binded services will be available using an environmental variable called VCAP_SERVICES
+
+
+
