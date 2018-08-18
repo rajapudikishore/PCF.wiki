@@ -48,7 +48,7 @@ Subsytems:
 1. **Availability Zones** 
 - Application instances are evenly distributed across availability zones
 
-2.** BOSH**
+2. ** BOSH**
 - Elastic runtime processes are monitored and automatically restarted
 - Elastic runtime processes are monitored and automatically restarted
 
