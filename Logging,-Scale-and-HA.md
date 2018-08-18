@@ -1,9 +1,9 @@
-Fundamental changes
+**Fundamental changes**
 - Distributed systems
 - Ephemeral Infrastructure
 - Immutable Infrastucture
 
-Modern methodology for delivering cloud based apps - 12 Factor app
+**Modern methodology for delivering cloud based apps - 12 Factor app**
 
 - Processes
 - Concurrency (Scale Out)
