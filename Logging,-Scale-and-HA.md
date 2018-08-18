@@ -62,7 +62,7 @@ Subsytems:
 - Scale instances: cf scale myapp -i 3 (there will not be any downtime and new instances will be load balanced automatically)
 - Application events log: cf events myapp 
 
-FAQ
+## FAQ
 
 - Fundamental changes impacting app design and delivery - distributed systems, affirmal infrastructure, immutable infrastructure 
 - Modern methodology for delivering cloud based apps - 12 Factor app - processes, concurrency, disposability, Logs
