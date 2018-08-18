@@ -1,4 +1,4 @@
-**Fundamental changes**
+**Fundamental changes impacting app design and delivery**
 - Distributed systems
 - Ephemeral Infrastructure
 - Immutable Infrastucture
