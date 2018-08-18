@@ -57,10 +57,10 @@ Subsytems:
 - Converger checks whether Desired state = Actual state and if not equal, holds an auction and creates new instances
 
 ## commands
-Tail logs: cf logs myapp | grep “API\|CELL”
-Scale memory: cf scale myapp -m 1G (application will restart - there will  be downtime)
-Scale instances: cf scale myapp -i 3 (there will not be any downtime and new instances will be load balanced automatically)
-Application events log: cf events myapp 
+- Tail logs: cf logs myapp | grep “API\|CELL”
+- Scale memory: cf scale myapp -m 1G (application will restart - there will  be downtime)
+- Scale instances: cf scale myapp -i 3 (there will not be any downtime and new instances will be load balanced automatically)
+- Application events log: cf events myapp 
 
 FAQ
 
