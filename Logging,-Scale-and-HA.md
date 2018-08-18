@@ -47,12 +47,15 @@ Subsytems:
 ## High Availability
 1. **Availability Zones** 
 - Application instances are evenly distributed across availability zones
+
 2.** BOSH**
 - Elastic runtime processes are monitored and automatically restarted
 - Elastic runtime processes are monitored and automatically restarted
+
 3. **Failed VMs**
 - Failed VMs will be recreated automatically
 - In case Router VM crashes,  Resurrector determines a missing VM and requests BOSH Director to provision a new Router VM
+
 4. **Self healing application instances**
 - Once running, failed application instances will be recreated automatically
 - Converger checks whether Desired state = Actual state and if not equal, holds an auction and creates new instances
