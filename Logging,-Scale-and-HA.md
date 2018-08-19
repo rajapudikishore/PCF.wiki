@@ -21,6 +21,7 @@
 ## Diego
 - Schedules tasks (Staging an app) and Long Running Processes (LRPs) (Eg:Webapp)
 - Tasks and LRPs run within a container and the container is immutable
+![](https://github.com/rajapudikishore/PCF/blob/master/images/1.jpg)
 - Containers run within cells
 - Containers are managed by Garden
 - Rep is a process that runs in a cell as well. Rep represents the cell in BBS/auctions
