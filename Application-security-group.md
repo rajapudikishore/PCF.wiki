@@ -11,3 +11,17 @@ is a json file with an array of objects where you define
 - destination 
 - ports
 ![](https://github.com/rajapudikishore/PCF/blob/master/images/20.JPG)
+
+## commands
+- cf security-groups (lists all security  groups)
+- cf security-group all_open (opens all_open security group to view)
+- cf staging-security-groups (shows what security-group will be applied during staging our app)
+- cf running-security-groups (shows what security-group will be applied during running our app)
+- cf unbind-running-security-group all_open (unbinds the running-security-group but will only apply after restarting app)
+
+## create and bind security group
+- cf create-security-group <name> <File-location>
+- cf bind-security-group <security-group-name> <organization-name> <space-name>
+
+
+
