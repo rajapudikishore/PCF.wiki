@@ -1,0 +1,11 @@
+## 12-factor app
+- Treat logs as event streams
+
+# Loggregator
+
+- Executor captures stdout and stderr as streams and forwards to Metron (which also lives on the cell as a process) and forwards them to Loggregator.
+- Loggrgator is made up of few pieces, one of them is Doppler
+- Doppler is responsible for forwarding those logs to different log drains
+- Additinally, doppler forwards the logs to Traffic controller, which is responsible for cf logs and Firehose
+- Firehose nozzle can be connected to different  visualization tools like Datadog nozzle.
+
