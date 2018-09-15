@@ -9,3 +9,7 @@
 - Additinally, doppler forwards the logs to Traffic controller, which is responsible for cf logs and Firehose
 - Firehose nozzle can be connected to different  visualization tools like Datadog nozzle.
 
+![](https://github.com/rajapudikishore/PCF/blob/master/images/21.JPG)
+![](https://github.com/rajapudikishore/PCF/blob/master/images/22.JPG)
+![](https://github.com/rajapudikishore/PCF/blob/master/images/23.JPG)
+
