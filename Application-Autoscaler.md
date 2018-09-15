@@ -14,6 +14,6 @@ cf create-service app-autoscaler gold autoscaler
 ## bind autoscaler service
 cf bind-service app-name autoscaler
 
-Types of AUtoscaling
+## Types of Autoscaling
 - CPU thresholds - increase or decrease instances based on CPU lows and highs (average CPU% of all instances will be used to autoscale)
 - Scheduling - schedule increase or decrease instances based on fixed time
