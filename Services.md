@@ -25,5 +25,9 @@ manages service instance life cycle
 ## VCAP_Services
 All the configuration of the binded services will be available using an environmental variable called VCAP_SERVICES
 
+## Types of Services instances
+- Managed Services (advertised on Market place Eg: Redis, mysql etc.)
+- User Provided services (provided services Eg: Oracle, ERP etc.)
+
 
 
