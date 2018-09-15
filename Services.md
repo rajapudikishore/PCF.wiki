@@ -29,7 +29,7 @@ All the configuration of the binded services will be available using an environm
 - Managed Services (advertised on Market place, which uses Service broker API and provisioned automatically by PCF Eg: Redis, mysql etc.)
 - User Provided services (provided services by User and provisioned outside of PCF (not in Market place) Eg: Oracle, DB2, ERP etc.)
 
-# After binding a service to an application, why is the application restarted?
+### After binding a service to an application, why is the application restarted?
 To read the latest environment variables (VCAP_SERVICES)
 
 
