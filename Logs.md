@@ -14,3 +14,11 @@
 ![](https://github.com/rajapudikishore/PCF/blob/master/images/22.JPG)
 ![](https://github.com/rajapudikishore/PCF/blob/master/images/23.JPG)
 
+## logdrain using paper trail
+
+cf create-user-provided-service logdrain-service-name -l syslog://papertrail-ip:port 
+cf bind-serviceservice-name logdrain-service-name
+
+### is restarting the app required when you bind a log drainer?
+Not required, since the application writes the logs only to stdout and stdErr, which flow to Doppler and Doppler is the one that is responsible for log drain
+
