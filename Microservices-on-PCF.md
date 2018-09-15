@@ -28,7 +28,7 @@ Eg: Saving data in files on disk, passing session state across the application s
 - Substantial Devops skills required to run microservices
 
 ## How does a move to microservices change your team culture
-- devops
+- devops culture
 - organize business capabilty teams (every team using their own set of microservices makes supporting much easier)
 
 
