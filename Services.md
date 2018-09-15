@@ -27,7 +27,7 @@ All the configuration of the binded services will be available using an environm
 
 ## Types of Services instances
 - Managed Services (advertised on Market place Eg: Redis, mysql etc.)
-- User Provided services (provided services Eg: Oracle, ERP etc.)
+- User Provided services (provided services by User (not in Market place) Eg: Oracle, DB2, ERP etc.)
 
 
 
