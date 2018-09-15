@@ -26,7 +26,7 @@ manages service instance life cycle
 All the configuration of the binded services will be available using an environmental variable called VCAP_SERVICES
 
 ## Types of Services instances
-- Managed Services (advertised on Market place Eg: Redis, mysql etc.)
+- Managed Services (advertised on Market place, which uses Service broker API and provisioned automatically by PCF Eg: Redis, mysql etc.)
 - User Provided services (provided services by User (not in Market place) Eg: Oracle, DB2, ERP etc.)
 
 
