@@ -18,7 +18,7 @@ cf bind-service app-name autoscaler
 - CPU thresholds - increase or decrease instances based on CPU lows and highs (average CPU% of all instances will be used to autoscale)
 - Scheduling - schedule increase or decrease instances based on fixed time
 
-![](https://github.com/rajapudikishore/PCF/blob/master/images/24.jpg)
+![](https://github.com/rajapudikishore/PCF/blob/master/images/24.JPG)
 
 ## How to handle autoscaling at the data tier
 - There are several tools available like Pivotal Gemfire that can autoscale at the data level as well
