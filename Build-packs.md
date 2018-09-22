@@ -10,7 +10,7 @@
 
 ## bin/detect
 - cf push - cell iterates over all admin and system build packs calling: bin/detect scripts until one returns exit code 0
-- cf push -b <url|name> - bin/detect is not called
+- cf push -b <build pack url|name> - bin/detect is not called, instead the specified build pack is used
 
 ## bin/compile - provides any of the following if needed
 - Runtime - Java VM, Ruby Interpreter, Javascript interpreter
