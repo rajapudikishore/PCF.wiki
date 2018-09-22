@@ -11,8 +11,12 @@
 ## Binding 
 - provide unique credentials per binding
 
+![](https://github.com/rajapudikishore/PCF/blob/master/images/26.JPG)
+
 ## Create service broker
 - cf create-service-broker
+
+![](https://github.com/rajapudikishore/PCF/blob/master/images/27.JPG)
 
 ## FAQ
 - where does a service broker have to be deployed - It can be deployed somewhere, where cloud controller can reach it via an https call
