@@ -18,7 +18,7 @@
 - Support libraries - Ruby gems, NPM packages
 
 ## bin/release - Output a YAML document in the following form
-
+![](https://github.com/rajapudikishore/PCF/blob/master/images/25.JPG)
 only the web:value is used to get the start command for the app
 
 ## demo
