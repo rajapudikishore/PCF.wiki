@@ -23,10 +23,10 @@ only the web:value is used to get the start command for the app
 
 ## demo
 - cf buildpacks - lists all build packs
-
+- push a custom build pack - cf push (app-name) -p *.jar -b (build-pack-url)
 
 ## set environment variables to alter build pack
 
 You can set a version of a java using following command. Similarly, you can set a Tomcat version etc.
 
-cf set-env "app-name" JBP_CONFIG_OPEN_JDK_JRE "{ jre: { version : 1.8.0_45 }}"
+cf set-env (app-name) JBP_CONFIG_OPEN_JDK_JRE "{ jre: { version : 1.8.0_45 }}"
