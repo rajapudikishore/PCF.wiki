@@ -19,6 +19,7 @@
 - Router
 
 ## Diego
+- Diego is a self-healing container management system that attempts to keep the correct number of instances running in Diego Cells to avoid network failures and crashes. Diego schedules and runs Tasks and Long-Running Processes (LRP).
 - Schedules tasks (Staging an app) and Long Running Processes (LRPs) (Eg:Webapp)
 - Tasks and LRPs run within a container and the container is immutable
 ![](https://github.com/rajapudikishore/PCF/blob/master/images/1.jpg)
