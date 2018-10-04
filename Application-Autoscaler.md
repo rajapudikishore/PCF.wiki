@@ -5,8 +5,8 @@ cf m (explore what is there in marketplace)
 cf m -s app-autoscaler (see the plans offered by app-autoscaler)
 
 ## service plans
-Bronze - Less resource intensive. This plan monitors and scales applications every 5 minutes.
-Gold - The closest to real time. This plan monitors and scales applications every 30 seconds.
+- Bronze - Less resource intensive. This plan monitors and scales applications every 5 minutes.
+- Gold - The closest to real time. This plan monitors and scales applications every 30 seconds.
 
 ## create app autoscaler service
 cf create-service app-autoscaler gold autoscaler
