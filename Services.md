@@ -9,7 +9,8 @@
 - During the mysql binding VCAP_Services for mysql will be injected into the container
 - Cf env myapp - Prints out all the environment variables of myapp
 - Any PCF unmanaged services can also be provisioned (User provided service instances Eg: Oracle, DB2)
-- Cf create-user-provided-service service-name -p uri
+- Cf create-user-provided-service service-name -p uri (cf cups)
+- Cf update-user-provided-service service-name (cf uups)
 
 ## Marketplace
 Managed services advertise a catalog of plans from which instances can be provisioned.
