@@ -1,8 +1,8 @@
-- I. Codebase
+- I. **Codebase**
 One codebase tracked in revision control, many deploys
-- II. Dependencies
+- II. **Dependencies**
 Explicitly declare and isolate dependencies
-- III. Config
+- III. **Config**
 Store config in the environment
 - IV. Backing services
 Treat backing services as attached resources
